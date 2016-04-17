@@ -12,4 +12,4 @@ The user will also be able to add more graphs to the page.
 
 All graphs on the page share the same time interval.
 
-The desired feature is that the user may change the time interval, and all the graphs no the page update accordingly.
+The desired feature is that the user may change the time interval, and all the graphs on the page update accordingly.
